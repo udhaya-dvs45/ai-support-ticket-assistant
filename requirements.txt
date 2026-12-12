@@ -1,0 +1,10 @@
+streamlit
+groq
+sqlalchemy
+psycopg[binary]
+python-dotenv
+pandas
+email-validator
+pytest
+pytest-cov
+pytest-mock
